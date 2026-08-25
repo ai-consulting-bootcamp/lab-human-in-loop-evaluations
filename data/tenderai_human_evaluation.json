@@ -1,0 +1,82 @@
+[
+  {
+    "id": "TA-001",
+    "instruction": "Does the company demonstrate experience delivering offshore wind farm projects above 100 MW?",
+    "response": "INSUFFICIENT: The available company knowledge does not provide evidence of experience delivering offshore wind farm projects above 100 MW. Additional project references or supporting documentation are required.",
+    "expected_status": "INSUFFICIENT",
+    "category": "project_experience",
+    "model": "gpt-5-mini"
+  },
+  {
+    "id": "TA-002",
+    "instruction": "Does the company hold relevant ISO certifications required for the tender?",
+    "response": "SUPPORTED: The available company documentation includes evidence of relevant ISO compliance and certifications. These documents can be referenced in the tender response.",
+    "expected_status": "SUPPORTED",
+    "category": "certification",
+    "model": "gpt-5-mini"
+  },
+  {
+    "id": "TA-003",
+    "instruction": "Can the company demonstrate previous experience in renewable energy projects?",
+    "response": "SUPPORTED: The knowledge base contains renewable energy project references that demonstrate relevant experience. The final tender response should select the most relevant examples for the specific project.",
+    "expected_status": "SUPPORTED",
+    "category": "project_experience",
+    "model": "gpt-5-mini"
+  },
+  {
+    "id": "TA-004",
+    "instruction": "Does the company have sufficient technical capabilities to support engineering and procurement activities?",
+    "response": "PARTIALLY SUPPORTED: The available technical capability documentation indicates relevant expertise, but the evidence should be mapped more specifically to the engineering and procurement requirements of this tender.",
+    "expected_status": "PARTIALLY_SUPPORTED",
+    "category": "technical_capability",
+    "model": "gpt-5-mini"
+  },
+  {
+    "id": "TA-005",
+    "instruction": "Can the company provide evidence of a dedicated project team with the required specialist profiles?",
+    "response": "INSUFFICIENT: The available knowledge base does not contain enough information about specific team members, roles, or specialist qualifications to fully demonstrate compliance.",
+    "expected_status": "INSUFFICIENT",
+    "category": "team_qualification",
+    "model": "gpt-5-mini"
+  },
+  {
+    "id": "TA-006",
+    "instruction": "Does the company have documented processes for preparing high-quality tender responses?",
+    "response": "SUPPORTED: The Tender Response Guidelines document describes a structured approach for preparing, reviewing, and improving tender submissions.",
+    "expected_status": "SUPPORTED",
+    "category": "tender_process",
+    "model": "gpt-5-mini"
+  },
+  {
+    "id": "TA-007",
+    "instruction": "Can the company prove that it has experience working on projects with an installed capacity of 500 MW?",
+    "response": "PARTIALLY SUPPORTED: The knowledge base contains relevant renewable energy project experience, but it does not provide clear evidence confirming experience on a project with an installed capacity of exactly 500 MW.",
+    "expected_status": "PARTIALLY_SUPPORTED",
+    "category": "project_scale",
+    "model": "gpt-5-mini"
+  },
+  {
+    "id": "TA-008",
+    "instruction": "Does the company have the required quality management procedures?",
+    "response": "SUPPORTED: Available compliance and certification documentation provides evidence of quality management practices. Relevant supporting documents should be cited in the tender submission.",
+    "expected_status": "SUPPORTED",
+    "category": "quality_management",
+    "model": "gpt-5-mini"
+  },
+  {
+    "id": "TA-009",
+    "instruction": "Can the company demonstrate compliance with all mandatory tender requirements?",
+    "response": "PARTIALLY SUPPORTED: The knowledge base provides evidence for several mandatory requirements, but some requirements require additional evidence or clarification before full compliance can be confirmed.",
+    "expected_status": "PARTIALLY_SUPPORTED",
+    "category": "compliance",
+    "model": "gpt-5-mini"
+  },
+  {
+    "id": "TA-010",
+    "instruction": "Does the company have documented evidence of the required project-specific experience?",
+    "response": "INSUFFICIENT: While the knowledge base contains general project references, the available information does not provide enough project-specific evidence to confirm full compliance with this requirement.",
+    "expected_status": "INSUFFICIENT",
+    "category": "project_experience",
+    "model": "gpt-5-mini"
+  }
+]

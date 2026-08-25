@@ -1,0 +1,36 @@
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.17.0
+    container_name: argilla-elasticsearch
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - ES_JAVA_OPTS=-Xms512m -Xmx512m
+    ports:
+      - "9200:9200"
+    volumes:
+      - elasticsearch_data:/usr/share/elasticsearch/data
+
+  redis:
+    image: redis:7-alpine
+    container_name: argilla-redis
+    ports:
+      - "6379:6379"
+
+  argilla:
+    image: argilla/argilla-server:latest
+    container_name: argilla-human-evaluation
+    depends_on:
+      - elasticsearch
+      - redis
+    environment:
+      - ARGILLA_ELASTICSEARCH=http://elasticsearch:9200
+      - ARGILLA_REDIS_URL=redis://redis:6379/0
+      - USERNAME=admin
+      - PASSWORD=Admin12345!
+      - WORKSPACE=human-evaluation
+    ports:
+      - "6900:6900"
+
+volumes:
+  elasticsearch_data:
