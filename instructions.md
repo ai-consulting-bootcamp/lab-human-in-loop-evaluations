@@ -29,6 +29,19 @@ You need to systematically evaluate LLM outputs for quality, accuracy, and align
 
 ---
 
+## Core path
+
+1. Complete **Part 1: Setup & Configuration (60-90 minutes)**.
+2. Complete **Step 1: Set Up Argilla Space on Hugging Face (20-30 min)**.
+3. Complete **Step 2: Connect to Argilla Programmatically (15-20 min)**.
+4. Complete **Step 3: Prepare Your Evaluation Data (25-40 min)**.
+5. Complete **Part 2: Create Annotation Interface (60-90 minutes)**.
+6. Complete **Step 4: Write Annotator Guidelines (30-40 min)**.
+7. Complete **Step 5: Configure Argilla Dataset (20-30 min)**.
+8. Complete **Step 6: Upload Data to Argilla (10-20 min)**.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must do the work, run the checks, and explain your own result.
+
 ## Introduction
 
 Human-in-the-loop evaluation is essential for:
@@ -217,6 +230,9 @@ Writing good annotator guidelines is critical for getting reliable results. Good
 
 **Guidelines Template Structure:**
 
+<details>
+<summary>Show code for this step (code)</summary>
+
 ```
 Task Overview:
 [1-2 sentences describing what annotators are evaluating]
@@ -240,7 +256,12 @@ Quality Checks:
 [What annotators should verify before submitting]
 ```
 
+</details>
+
 **Example for Code Generation Task:**
+
+<details>
+<summary>Show code for this step (code)</summary>
 
 ```
 Your task is to evaluate LLM responses to code generation prompts.
@@ -264,6 +285,8 @@ Scoring: Add points from all criteria. Final score: 0-7.
 
 If both responses score ≤4, select one to correct manually.
 ```
+
+</details>
 
 **Cumulative ratings vs. Likert scales:**
 - **Cumulative ratings** (recommended): Add points for explicit criteria. Forces clarity about what "good" means.
@@ -500,7 +523,7 @@ If both responses score ≤4, select one to correct manually.
 
 - **Filenames:** Use clear, descriptive names (avoid vague names such as `lab.ipynb`, `final_v2.py`, or `untitled.md`).
 - **Scope:** Your **GitHub** repository must contain **only materials for this lab**—no unrelated projects, dumps, or personal files.
-- **README:** Include a `README.md` with how to run your work (when applicable) and a clear map of each file/folder. Any required **short narrative paragraph** must live in **`lab_summary.md`** at the repository root—**not** in `README.md`.
+- **README:** Include a `README.md` with how to run your work (when applicable) and a clear map of each file/folder. Any required **short narrative paragraph** must live in **`lab_proof.md`** at the repository root—**not** in `README.md`.
 
 **GitHub only:** Submit the URL to a **GitHub repository** that contains everything for this lab (Markdown, code, exports, images, decks). Do **not** submit a standalone Google Doc, Notion page, or cloud-only link as your primary deliverable—put sources or exports (for example `.md`, `.pdf`, `.pptx`, screenshots) **in the repository**.
 
@@ -520,7 +543,7 @@ Submit the following items:
    - Saved as: `annotated_dataset.csv` or `.json`
 
 4. **Analysis Summary (Step 9)**
-   - **One short paragraph** plus optional bullets/tables/screenshots for metrics (saved as: `lab_summary.md` at the repository root)
+   - **One short paragraph** plus optional bullets/tables/screenshots for metrics (saved as: `lab_proof.md` at the repository root)
 
 5. **Reflection (Optional)**
    - What worked well in your annotation process?
@@ -618,3 +641,50 @@ If you finish early or want to go deeper:
 ---
 
 *Remember: Human evaluation is an investment in quality. The time spent setting up a good annotation process pays off in reliable, actionable insights.*
+
+---
+
+## Submission Guidelines
+
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
+
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Complete one checkpoint
+
+Finish one task and record its evidence before you start the next task.
+
+### Tip 2: Open only the help for the current task
+
+If the lab contains a collapsed code block, open the block for the current step. The block is a partial template. It is not the complete solution.
+
+### Tip 3: Ask for one missing piece
+
+If you are stuck, state the task, the result you expected, the result you observed, and the smallest check you tried.
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.

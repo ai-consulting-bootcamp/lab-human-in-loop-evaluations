@@ -1,7 +1,5 @@
 # Build your own human evaluation lab
 
-**Track:** Module 5 — Evaluation & strategy · **When:** Week 7, Day 4 · **Status:** Optional / Extra
-
 This repository contains everything you need for this lab.
 
 ## Files
